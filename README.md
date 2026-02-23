@@ -82,9 +82,3 @@ No frameworks. No dependencies. Pure frontend.
 ## 📌 Challenge Source
 
 Design challenge from **devChallenges.io**
-
----
-
-## 👤 Author
-
-Coded by **Reee**
